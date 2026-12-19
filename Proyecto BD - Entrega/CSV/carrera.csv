@@ -1,0 +1,108 @@
+temporada,ronda,nombre,fecha,hora,tiene_sprint,circuito
+2020,1,Austrian Grand Prix,2020-07-05,13:10:00,false,red_bull_ring
+2020,2,Styrian Grand Prix,2020-07-12,13:10:00,false,red_bull_ring
+2020,3,Hungarian Grand Prix,2020-07-19,13:10:00,false,hungaroring
+2020,4,British Grand Prix,2020-08-02,13:10:00,false,silverstone
+2020,5,70th Anniversary Grand Prix,2020-08-09,13:10:00,false,silverstone
+2020,6,Spanish Grand Prix,2020-08-16,13:10:00,false,catalunya
+2020,7,Belgian Grand Prix,2020-08-30,13:10:00,false,spa
+2020,8,Italian Grand Prix,2020-09-06,13:10:00,false,monza
+2020,9,Tuscan Grand Prix,2020-09-13,13:10:00,false,mugello
+2020,10,Russian Grand Prix,2020-09-27,11:10:00,false,sochi
+2020,11,Eifel Grand Prix,2020-10-11,13:10:00,false,nurburgring
+2020,12,Portuguese Grand Prix,2020-10-25,12:10:00,false,portimao
+2020,13,Emilia Romagna Grand Prix,2020-11-01,12:10:00,false,imola
+2020,14,Turkish Grand Prix,2020-11-15,10:10:00,false,istanbul
+2020,15,Bahrain Grand Prix,2020-11-29,14:10:00,false,bahrain
+2020,16,Sakhir Grand Prix,2020-12-06,17:10:00,false,bahrain
+2020,17,Abu Dhabi Grand Prix,2020-12-13,13:10:00,false,yas_marina
+2021,1,Bahrain Grand Prix,2021-03-28,15:00:00,false,bahrain
+2021,2,Emilia Romagna Grand Prix,2021-04-18,13:00:00,false,imola
+2021,3,Portuguese Grand Prix,2021-05-02,14:00:00,false,portimao
+2021,4,Spanish Grand Prix,2021-05-09,13:00:00,false,catalunya
+2021,5,Monaco Grand Prix,2021-05-23,13:00:00,false,monaco
+2021,6,Azerbaijan Grand Prix,2021-06-06,12:00:00,false,baku
+2021,7,French Grand Prix,2021-06-20,13:00:00,false,ricard
+2021,8,Styrian Grand Prix,2021-06-27,13:00:00,false,red_bull_ring
+2021,9,Austrian Grand Prix,2021-07-04,13:00:00,false,red_bull_ring
+2021,10,British Grand Prix,2021-07-18,14:00:00,true,silverstone
+2021,11,Hungarian Grand Prix,2021-08-01,13:00:00,false,hungaroring
+2021,12,Belgian Grand Prix,2021-08-29,13:00:00,false,spa
+2021,13,Dutch Grand Prix,2021-09-05,13:00:00,false,zandvoort
+2021,14,Italian Grand Prix,2021-09-12,13:00:00,true,monza
+2021,15,Russian Grand Prix,2021-09-26,12:00:00,false,sochi
+2021,16,Turkish Grand Prix,2021-10-10,12:00:00,false,istanbul
+2021,17,United States Grand Prix,2021-10-24,19:00:00,false,americas
+2021,18,Mexico City Grand Prix,2021-11-07,19:00:00,false,rodriguez
+2021,19,São Paulo Grand Prix,2021-11-14,17:00:00,true,interlagos
+2021,20,Qatar Grand Prix,2021-11-21,14:00:00,false,losail
+2021,21,Saudi Arabian Grand Prix,2021-12-05,17:30:00,false,jeddah
+2021,22,Abu Dhabi Grand Prix,2021-12-12,13:00:00,false,yas_marina
+2022,1,Bahrain Grand Prix,2022-03-20,15:00:00,false,bahrain
+2022,2,Saudi Arabian Grand Prix,2022-03-27,17:00:00,false,jeddah
+2022,3,Australian Grand Prix,2022-04-10,05:00:00,false,albert_park
+2022,4,Emilia Romagna Grand Prix,2022-04-24,13:00:00,true,imola
+2022,5,Miami Grand Prix,2022-05-08,19:30:00,false,miami
+2022,6,Spanish Grand Prix,2022-05-22,13:00:00,false,catalunya
+2022,7,Monaco Grand Prix,2022-05-29,13:00:00,false,monaco
+2022,8,Azerbaijan Grand Prix,2022-06-12,11:00:00,false,baku
+2022,9,Canadian Grand Prix,2022-06-19,18:00:00,false,villeneuve
+2022,10,British Grand Prix,2022-07-03,14:00:00,false,silverstone
+2022,11,Austrian Grand Prix,2022-07-10,13:00:00,true,red_bull_ring
+2022,12,French Grand Prix,2022-07-24,13:00:00,false,ricard
+2022,13,Hungarian Grand Prix,2022-07-31,13:00:00,false,hungaroring
+2022,14,Belgian Grand Prix,2022-08-28,13:00:00,false,spa
+2022,15,Dutch Grand Prix,2022-09-04,13:00:00,false,zandvoort
+2022,16,Italian Grand Prix,2022-09-11,13:00:00,false,monza
+2022,17,Singapore Grand Prix,2022-10-02,12:00:00,false,marina_bay
+2022,18,Japanese Grand Prix,2022-10-09,05:00:00,false,suzuka
+2022,19,United States Grand Prix,2022-10-23,19:00:00,false,americas
+2022,20,Mexico City Grand Prix,2022-10-30,20:00:00,false,rodriguez
+2022,21,São Paulo Grand Prix,2022-11-13,18:00:00,true,interlagos
+2022,22,Abu Dhabi Grand Prix,2022-11-20,13:00:00,false,yas_marina
+2023,1,Bahrain Grand Prix,2023-03-05,15:00:00,false,bahrain
+2023,2,Saudi Arabian Grand Prix,2023-03-19,17:00:00,false,jeddah
+2023,3,Australian Grand Prix,2023-04-02,05:00:00,false,albert_park
+2023,4,Azerbaijan Grand Prix,2023-04-30,11:00:00,true,baku
+2023,5,Miami Grand Prix,2023-05-07,19:30:00,false,miami
+2023,6,Monaco Grand Prix,2023-05-28,13:00:00,false,monaco
+2023,7,Spanish Grand Prix,2023-06-04,13:00:00,false,catalunya
+2023,8,Canadian Grand Prix,2023-06-18,18:00:00,false,villeneuve
+2023,9,Austrian Grand Prix,2023-07-02,13:00:00,true,red_bull_ring
+2023,10,British Grand Prix,2023-07-09,14:00:00,false,silverstone
+2023,11,Hungarian Grand Prix,2023-07-23,13:00:00,false,hungaroring
+2023,12,Belgian Grand Prix,2023-07-30,13:00:00,true,spa
+2023,13,Dutch Grand Prix,2023-08-27,13:00:00,false,zandvoort
+2023,14,Italian Grand Prix,2023-09-03,13:00:00,false,monza
+2023,15,Singapore Grand Prix,2023-09-17,12:00:00,false,marina_bay
+2023,16,Japanese Grand Prix,2023-09-24,05:00:00,false,suzuka
+2023,17,Qatar Grand Prix,2023-10-08,17:00:00,true,losail
+2023,18,United States Grand Prix,2023-10-22,19:00:00,true,americas
+2023,19,Mexico City Grand Prix,2023-10-29,20:00:00,false,rodriguez
+2023,20,São Paulo Grand Prix,2023-11-05,17:00:00,true,interlagos
+2023,21,Las Vegas Grand Prix,2023-11-19,06:00:00,false,vegas
+2023,22,Abu Dhabi Grand Prix,2023-11-26,13:00:00,false,yas_marina
+2024,1,Bahrain Grand Prix,2024-03-02,15:00:00,false,bahrain
+2024,2,Saudi Arabian Grand Prix,2024-03-09,17:00:00,false,jeddah
+2024,3,Australian Grand Prix,2024-03-24,04:00:00,false,albert_park
+2024,4,Japanese Grand Prix,2024-04-07,05:00:00,false,suzuka
+2024,5,Chinese Grand Prix,2024-04-21,07:00:00,true,shanghai
+2024,6,Miami Grand Prix,2024-05-05,20:00:00,true,miami
+2024,7,Emilia Romagna Grand Prix,2024-05-19,13:00:00,false,imola
+2024,8,Monaco Grand Prix,2024-05-26,13:00:00,false,monaco
+2024,9,Canadian Grand Prix,2024-06-09,18:00:00,false,villeneuve
+2024,10,Spanish Grand Prix,2024-06-23,13:00:00,false,catalunya
+2024,11,Austrian Grand Prix,2024-06-30,13:00:00,true,red_bull_ring
+2024,12,British Grand Prix,2024-07-07,14:00:00,false,silverstone
+2024,13,Hungarian Grand Prix,2024-07-21,13:00:00,false,hungaroring
+2024,14,Belgian Grand Prix,2024-07-28,13:00:00,false,spa
+2024,15,Dutch Grand Prix,2024-08-25,13:00:00,false,zandvoort
+2024,16,Italian Grand Prix,2024-09-01,13:00:00,false,monza
+2024,17,Azerbaijan Grand Prix,2024-09-15,11:00:00,false,baku
+2024,18,Singapore Grand Prix,2024-09-22,12:00:00,false,marina_bay
+2024,19,United States Grand Prix,2024-10-20,19:00:00,true,americas
+2024,20,Mexico City Grand Prix,2024-10-27,20:00:00,false,rodriguez
+2024,21,São Paulo Grand Prix,2024-11-03,17:00:00,true,interlagos
+2024,22,Las Vegas Grand Prix,2024-11-23,06:00:00,false,vegas
+2024,23,Qatar Grand Prix,2024-12-01,17:00:00,true,losail
+2024,24,Abu Dhabi Grand Prix,2024-12-08,13:00:00,false,yas_marina
